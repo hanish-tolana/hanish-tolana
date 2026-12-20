@@ -22,8 +22,8 @@ I build small, free tools that do one job well and keep your data on your own de
 <td width="50%" valign="top">
 <a href="https://hanish-tolana.github.io/trustboard/"><img src="https://raw.githubusercontent.com/hanish-tolana/trustboard/main/docs/preview.gif" alt="Trustboard preview: one control counts toward four frameworks, then a risk moves down the heat map" width="100%"></a>
 <h3>Trustboard</h3>
-All your compliance in one place: NIST CSF 2.0, SOC 2, ISO 27001, GDPR and HIPAA today, with a much bigger pick-and-choose catalog on the way. Do a control once and it counts in every framework, score risks on a 5×5 heat map, export audit-ready spreadsheets and a Statement of Applicability.<br>
-<sub>387 requirements in the built-in catalogs · controls mapped across frameworks · local storage only · CSV and printable reports</sub><br><br>
+Every compliance in one place: 46 frameworks, laws and marks to pick and choose from, including SOC 2, ISO 27001 and twelve more ISO standards, PCI DSS, NIST CSF 2.0 and SP 800-171, GDPR, HIPAA, TPN / MPA, CIS Controls, CSA CCM, NIS2, DORA, the EU AI Act, Singapore's bizSAFE, Cyber Essentials and PDPA, India's DPDP Act and CERT-In directions. Mark each one <i>We have it</i> (with the certificate's expiry and issuer) or <i>Working toward it</i>, do a control once and it counts everywhere, score risks on a 5×5 heat map, export audit-ready spreadsheets.<br>
+<sub>2,732 requirements in the built-in catalogs · 28 starter controls mapped across all 46 · renewals flagged 90 days ahead · local storage only</sub><br><br>
 <a href="https://hanish-tolana.github.io/trustboard/"><b>Open the app</b></a> ·
 <a href="https://github.com/hanish-tolana/trustboard/releases/latest">Download</a> ·
 <a href="https://github.com/hanish-tolana/trustboard">Code</a>
@@ -71,7 +71,7 @@ For developers: keeps <code>.env</code> in sync with <code>.env.example</code> a
 <td width="50%" valign="top">
 <h3>What's next</h3>
 <ul>
-<li><b>Trustboard:</b> all compliances in one. A much bigger catalog to pick and choose from, with "we have it" and "we want it" per framework: the ISO family (27701, 27017, 27018, 22301, 9001, 20000-1, 42001), PCI DSS, India's DPDP Act, CMMI, TPN with the Gold Shield tier, Singapore's bizSAFE and Cyber Essentials, and more.</li>
+<li><b>Trustboard:</b> evidence packs you can hand to an auditor, and official crosswalks between frameworks where the publishers allow it.</li>
 <li><b>Renewly:</b> a money view (spend by month and category, price history, what you save by cancelling), on-device statement import that finds recurring charges, encrypted document attachments and yearly reports.</li>
 <li><b>Portlock:</b> notarized Mac builds and a quiet mode for kiosks.</li>
 </ul>

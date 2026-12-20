@@ -1,58 +1,106 @@
 <p align="center">
-  <img src="banner.png" alt="Small apps that respect you: Pixel Hush, QR Beam, Renewly and envkeeper. Free, open source and private." width="100%">
+  <img src="banner.png" alt="Small apps that respect you: Portlock, Trustboard, Pixel Hush, QR Beam, Renewly and envkeeper. Free, open source and on-device." width="100%">
 </p>
 
-I make small, free tools that do one job well and keep your data on your own device. No accounts, no tracking, no uploads. Each one runs in the browser and also comes as a download for Windows and Mac.
+I build small, free tools that do one job well and keep your data on your own device. No accounts, no servers, no analytics. Everything is MIT licensed, runs offline, and ships for Windows and Mac from a public build pipeline you can read.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://hanish-tolana.github.io/pixelhush/"><img src="https://raw.githubusercontent.com/hanish-tolana/pixelhush/main/docs/preview.gif" alt="Pixel Hush preview: hidden tags float over a photo and are removed" width="100%"></a>
-<h3>Pixel Hush</h3>
-Shows the hidden location, names and camera details inside your photos, then removes them without touching a single pixel.<br><br>
-<a href="https://hanish-tolana.github.io/pixelhush/"><b>Open the app</b></a> ·
-<a href="https://github.com/hanish-tolana/pixelhush/releases/latest">Download</a> ·
-<a href="https://github.com/hanish-tolana/pixelhush">Code</a>
+<a href="https://hanish-tolana.github.io/portlock/"><img src="https://raw.githubusercontent.com/hanish-tolana/portlock/main/docs/preview.gif" alt="Portlock preview: a USB drive is plugged in and Portlock asks for the password before it opens" width="100%"></a>
 </td>
-<td width="50%" valign="top">
-<a href="https://hanish-tolana.github.io/qrbeam/"><img src="https://raw.githubusercontent.com/hanish-tolana/qrbeam/main/docs/preview.gif" alt="QR Beam preview: a file travels from a laptop to a phone as QR codes" width="100%"></a>
-<h3>QR Beam</h3>
-Sends text and files between your phone and computer with animated QR codes. No cable, no internet, no account.<br><br>
-<a href="https://hanish-tolana.github.io/qrbeam/"><b>Open the app</b></a> ·
-<a href="https://github.com/hanish-tolana/qrbeam/releases/latest">Download</a> ·
-<a href="https://github.com/hanish-tolana/qrbeam">Code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://hanish-tolana.github.io/renewly/"><img src="https://raw.githubusercontent.com/hanish-tolana/renewly/main/docs/preview.gif" alt="Renewly preview: countdown rings and a 12-month timeline of renewals" width="100%"></a>
-<h3>Renewly</h3>
-Keeps track of passports, insurance, warranties and subscriptions, and puts the reminders in your own calendar.<br><br>
-<a href="https://hanish-tolana.github.io/renewly/"><b>Open the app</b></a> ·
-<a href="https://github.com/hanish-tolana/renewly/releases/latest">Download</a> ·
-<a href="https://github.com/hanish-tolana/renewly">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://hanish-tolana.github.io/envkeeper/"><img src="https://raw.githubusercontent.com/hanish-tolana/envkeeper/main/docs/preview.gif" alt="envkeeper preview: a commit with a leaked key is blocked" width="100%"></a>
-<h3>envkeeper</h3>
-For developers: keeps <code>.env</code> in sync with <code>.env.example</code> and stops API keys from being committed. Zero dependencies.<br><br>
-<a href="https://hanish-tolana.github.io/envkeeper/"><b>Try it in the browser</b></a> ·
-<a href="https://github.com/hanish-tolana/envkeeper/releases/latest">Download</a> ·
-<a href="https://github.com/hanish-tolana/envkeeper">Code</a>
+<td width="50%" valign="middle">
+<h3>Portlock <sup><code>new</code></sup></h3>
+<b>Data leak prevention for Windows and Mac.</b> USB drives, card readers and phones stay blocked until one shared password is typed, in full or read-only, for a set time or until removed. Wi-Fi, Ethernet, Bluetooth, AirDrop and Nearby Sharing lock the same way, on a schedule if you like, and every event goes into an exportable log.<br><br>
+<sub>Privileged service (scheduled task / LaunchDaemon) + Electron tray app over a named pipe · Windows device-installation policy and <code>pnputil</code> · Swift helper on DiskArbitration for the Mac · scrypt password hash · password-gated uninstall</sub><br><br>
+<a href="https://hanish-tolana.github.io/portlock/"><b>Website</b></a> ·
+<a href="https://github.com/hanish-tolana/portlock/releases/latest">Download</a> ·
+<a href="https://github.com/hanish-tolana/portlock">Code</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://hanish-tolana.github.io/trustboard/"><img src="https://raw.githubusercontent.com/hanish-tolana/trustboard/main/docs/preview.gif" alt="Trustboard preview: one control counts toward four frameworks, then a risk moves down the heat map" width="100%"></a>
-</td>
-<td width="50%" valign="middle">
 <h3>Trustboard</h3>
-Tracks compliance with NIST CSF 2.0, SOC 2, ISO 27001, GDPR and HIPAA in one place. Do a control once and it counts in every framework, score risks on a heat map, and export audit-ready spreadsheets.<br><br>
+All your compliance in one place: NIST CSF 2.0, SOC 2, ISO 27001, GDPR and HIPAA today, with a much bigger pick-and-choose catalog on the way. Do a control once and it counts in every framework, score risks on a 5×5 heat map, export audit-ready spreadsheets and a Statement of Applicability.<br>
+<sub>387 requirements in the built-in catalogs · controls mapped across frameworks · local storage only · CSV and printable reports</sub><br><br>
 <a href="https://hanish-tolana.github.io/trustboard/"><b>Open the app</b></a> ·
 <a href="https://github.com/hanish-tolana/trustboard/releases/latest">Download</a> ·
 <a href="https://github.com/hanish-tolana/trustboard">Code</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://hanish-tolana.github.io/pixelhush/"><img src="https://raw.githubusercontent.com/hanish-tolana/pixelhush/main/docs/preview.gif" alt="Pixel Hush preview: hidden tags float over a photo and are removed" width="100%"></a>
+<h3>Pixel Hush</h3>
+Shows the hidden location, names and camera details inside your photos, then removes them without touching a single pixel.<br>
+<sub>Own EXIF, XMP and IPTC parser · byte-exact rewrite of JPEG, PNG, WebP and GIF, no re-encoding · HEIC, AVIF, TIFF and BMP re-saved clean · batch and drag-and-drop</sub><br><br>
+<a href="https://hanish-tolana.github.io/pixelhush/"><b>Open the app</b></a> ·
+<a href="https://github.com/hanish-tolana/pixelhush/releases/latest">Download</a> ·
+<a href="https://github.com/hanish-tolana/pixelhush">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hanish-tolana.github.io/qrbeam/"><img src="https://raw.githubusercontent.com/hanish-tolana/qrbeam/main/docs/preview.gif" alt="QR Beam preview: a file travels from a laptop to a phone as QR codes" width="100%"></a>
+<h3>QR Beam</h3>
+Sends text and files between your phone and computer with animated QR codes. No cable, no internet, no account.<br>
+<sub>Binary QR frames with a session id and index, reassembled in any order from camera frames decoded in a Web Worker · integrity check on arrival · end-to-end round-trip tests for every code size</sub><br><br>
+<a href="https://hanish-tolana.github.io/qrbeam/"><b>Open the app</b></a> ·
+<a href="https://github.com/hanish-tolana/qrbeam/releases/latest">Download</a> ·
+<a href="https://github.com/hanish-tolana/qrbeam">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://hanish-tolana.github.io/renewly/"><img src="https://raw.githubusercontent.com/hanish-tolana/renewly/main/docs/preview.gif" alt="Renewly preview: countdown rings and a 12-month timeline of renewals" width="100%"></a>
+<h3>Renewly</h3>
+Keeps track of passports, insurance, warranties and subscriptions, and puts the reminders in your own calendar.<br>
+<sub>Countdown rings and a 12-month timeline · ICS export to any calendar · JSON backup and restore · works offline as a PWA</sub><br><br>
+<a href="https://hanish-tolana.github.io/renewly/"><b>Open the app</b></a> ·
+<a href="https://github.com/hanish-tolana/renewly/releases/latest">Download</a> ·
+<a href="https://github.com/hanish-tolana/renewly">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hanish-tolana.github.io/envkeeper/"><img src="https://raw.githubusercontent.com/hanish-tolana/envkeeper/main/docs/preview.gif" alt="envkeeper preview: a commit with a leaked key is blocked" width="100%"></a>
+<h3>envkeeper</h3>
+For developers: keeps <code>.env</code> in sync with <code>.env.example</code> and stops API keys from being committed.<br>
+<sub>Zero-dependency CLI and git pre-commit hook · nearly 40 secret patterns plus entropy checks · standalone binaries built with Bun · the same code runs in the browser playground</sub><br><br>
+<a href="https://hanish-tolana.github.io/envkeeper/"><b>Try it in the browser</b></a> ·
+<a href="https://github.com/hanish-tolana/envkeeper/releases/latest">Download</a> ·
+<a href="https://github.com/hanish-tolana/envkeeper">Code</a>
+</td>
+<td width="50%" valign="top">
+<h3>What's next</h3>
+<ul>
+<li><b>Trustboard:</b> all compliances in one. A much bigger catalog to pick and choose from, with "we have it" and "we want it" per framework: the ISO family (27701, 27017, 27018, 22301, 9001, 20000-1, 42001), PCI DSS, India's DPDP Act, CMMI, TPN with the Gold Shield tier, Singapore's bizSAFE and Cyber Essentials, and more.</li>
+<li><b>Renewly:</b> a money view (spend by month and category, price history, what you save by cancelling), on-device statement import that finds recurring charges, encrypted document attachments and yearly reports.</li>
+<li><b>Portlock:</b> notarized Mac builds and a quiet mode for kiosks.</li>
+</ul>
+Ideas and bug reports are welcome in each repo's Issues tab.
+</td>
 </tr>
 </table>
 
-All five are MIT licensed. Ideas, bug reports and pull requests are welcome in each repo's Issues tab.
+## Under the hood
+
+Every app is built the same way, so what you learn from one repo applies to all of them.
+
+| | |
+| --- | --- |
+| **Front end** | Plain HTML, CSS and ES modules. No framework, no bundler, no runtime dependencies. A strict Content Security Policy (`default-src 'self'`, no inline styles or scripts) is enforced in every page. |
+| **Design system** | One shared Liquid Glass kit (`glass.css` + `fx.js`): refraction through an SVG displacement filter on `backdrop-filter`, spring-based segmented controls and switches, light and dark mode, *Reduce motion* respected, keyboard and screen-reader friendly. |
+| **Offline** | The web apps are installable PWAs with a service worker that caches everything on first visit; all data lives in your browser's local storage on your device. |
+| **Desktop** | Electron 45 with context isolation and the sandbox on, and every permission request denied by default. Packaged with electron-builder as an NSIS installer and a universal DMG. Portlock adds a privileged background service and talks to it over a named pipe or Unix socket. |
+| **Builds** | GitHub Actions: `windows-latest` and `macos-15-intel` build the installers on every `v*` tag and attach them to a release; Pages deploys the site on every push to `main`. Builds are reproducible from the public source. |
+| **Tests** | `node:test` suites run in CI before every deploy and release: parsers, catalogs, state logic, IPC over real sockets, and scripted drivers for the privileged parts. |
+| **Explainer videos** | Each app has a 35-to-40-second captions-only explainer, rendered frame by frame from an HTML scene with headless Chromium and ffmpeg, so the video is drawn with the app's real styles. |
+| **Privacy** | No network calls except loading the app's own files. No accounts, no analytics, no crash reporting. The privacy section of each README says exactly where data is stored. |
+| **Signing** | The installers are not code-signed, so Windows SmartScreen and macOS Gatekeeper warn once; the READMEs explain the two clicks. The source is public, so you can also build them yourself. |
+
+## Principles
+
+1. **One job, done well.** Each tool solves one problem completely rather than ten problems halfway.
+2. **Your device, your data.** If a feature would need a server, it is redesigned until it does not.
+3. **Honest limits.** Every README has a section on what the app cannot do.
+4. **Readable code.** Small files, no magic, and comments that explain the why.
+
+All six are MIT licensed. Pull requests are welcome.

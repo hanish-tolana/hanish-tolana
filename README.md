@@ -92,7 +92,6 @@ Every app is built the same way, so what you learn from one repo applies to all 
 | **Desktop** | Electron 45 with context isolation and the sandbox on, and every permission request denied by default. Packaged with electron-builder as an NSIS installer and a universal DMG. Portlock adds a privileged background service and talks to it over a named pipe or Unix socket. |
 | **Builds** | GitHub Actions: `windows-latest` and `macos-15-intel` build the installers on every `v*` tag and attach them to a release; Pages deploys the site on every push to `main`. Builds are reproducible from the public source. |
 | **Tests** | `node:test` suites run in CI before every deploy and release: parsers, catalogs, state logic, IPC over real sockets, and scripted drivers for the privileged parts. |
-| **Explainer videos** | Each app has a 35-to-40-second captions-only explainer, rendered frame by frame from an HTML scene with headless Chromium and ffmpeg, so the video is drawn with the app's real styles. |
 | **Privacy** | No network calls except loading the app's own files. No accounts, no analytics, no crash reporting. The privacy section of each README says exactly where data is stored. |
 | **Signing** | The installers are not code-signed, so Windows SmartScreen and macOS Gatekeeper warn once; the READMEs explain the two clicks. The source is public, so you can also build them yourself. |
 

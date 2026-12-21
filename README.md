@@ -49,10 +49,10 @@ Sends text and files between your phone and computer with animated QR codes. No 
 <a href="https://github.com/hanish-tolana/qrbeam">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://hanish-tolana.github.io/renewly/"><img src="https://raw.githubusercontent.com/hanish-tolana/renewly/main/docs/preview.gif" alt="Renewly preview: countdown rings and a 12-month timeline of renewals" width="100%"></a>
+<a href="https://hanish-tolana.github.io/renewly/"><img src="https://raw.githubusercontent.com/hanish-tolana/renewly/main/docs/preview.gif" alt="Renewly preview: countdown rings, a 12-month timeline and the money view" width="100%"></a>
 <h3>Renewly</h3>
-Keeps track of passports, insurance, warranties and subscriptions, and puts the reminders in your own calendar.<br>
-<sub>Countdown rings and a 12-month timeline · ICS export to any calendar · JSON backup and restore · works offline as a PWA</sub><br><br>
+Keeps track of passports, insurance, warranties and subscriptions, shows what they all cost, finds subscriptions in a bank statement and locks the documents that go with them.<br>
+<sub>Countdown rings and a 12-month timeline · money view with price history and savings · on-device CSV statement import · AES-256 encrypted attachments · ICS export to any calendar · works offline as a PWA</sub><br><br>
 <a href="https://hanish-tolana.github.io/renewly/"><b>Open the app</b></a> ·
 <a href="https://github.com/hanish-tolana/renewly/releases/latest">Download</a> ·
 <a href="https://github.com/hanish-tolana/renewly">Code</a>
@@ -72,7 +72,7 @@ For developers: keeps <code>.env</code> in sync with <code>.env.example</code> a
 <h3>What's next</h3>
 <ul>
 <li><b>Trustboard:</b> evidence packs you can hand to an auditor, and official crosswalks between frameworks where the publishers allow it.</li>
-<li><b>Renewly:</b> a money view (spend by month and category, price history, what you save by cancelling), on-device statement import that finds recurring charges, encrypted document attachments and yearly reports.</li>
+<li><b>Renewly:</b> a heads-up before a renewal whose price went up, PDF statements alongside CSV, and sharing a list between your own devices without a server.</li>
 <li><b>Portlock:</b> notarized Mac builds and a quiet mode for kiosks.</li>
 </ul>
 Ideas and bug reports are welcome in each repo's Issues tab.

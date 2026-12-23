@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="banner.png" alt="Small apps that respect you: Drawgate, Covenara, Photonym, Heliogram, Cadentia and Hushpoint. Free, open source and on-device." width="100%">
+  <a href="https://hanish-tolana.github.io/"><img src="banner.png" alt="Small apps that respect you: Drawgate, Covenara, Photonym, Heliogram, Cadentia and Hushpoint. Free, open source and on-device." width="100%"></a>
 </p>
+
+<p align="center"><a href="https://hanish-tolana.github.io/"><b>See all six apps and find the one you need: hanish-tolana.github.io</b></a></p>
 
 I build small, free tools that do one job well and keep your data on your own device. No accounts, no servers, no analytics. Everything is MIT licensed, runs offline, and ships for Windows and Mac from a public build pipeline you can read.
 
